@@ -1,0 +1,12 @@
+{
+  "workspaceId": "6a40ff24c7f4a8bf28a0edb2",
+  "workspaceName": "Engineering",
+  "createdDate": "2026-06-28T11:01:56.582Z",
+  "projects": [
+    {
+      "projectId": "proj-1782644516582",
+      "name": "Engineering Core Project",
+      "status": "active"
+    }
+  ]
+}

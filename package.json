@@ -1,0 +1,10 @@
+{
+  "name": "taskforge",
+  "version": "1.0.0",
+  "description": "TaskForge MERN Project Management System",
+  "scripts": {
+    "install:all": "npm install --prefix client && npm install --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  }
+}
